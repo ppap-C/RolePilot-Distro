@@ -3,14 +3,14 @@
         "Author":  "PPAP",
         "Name":  "RolePilot",
         "InternalName":  "RolePilot",
-        "AssemblyVersion":  "0.6.0.0",
-        "Description":  "RolePilot は現在のジョブ/ロールに応じて「どこへ行くべきか」を画面上に表示し、vnavmesh と連携して移動を自動化します。絶コンテンツのロール別タイムライン誘導（開始時ポジション選択・LB タイミング表示対応）、BossMod の状態取り込みと絶ボス検出、コンテンツファインダーを使ったダンジョン周回補助にも対応します。",
+        "AssemblyVersion":  "0.7.0.0",
+        "Description":  "RolePilot は現在のジョブ/ロールに応じて「どこへ行くべきか」を画面上に表示するガイドプラグインです（自動移動は現在無効）。絶コンテンツのロール別タイムライン誘導は、開始時ポジション選択・フェーズ/残り時間・ヒント・LB タイミング・次の詠唱・少し先の立ち位置予告をまとめた完全ガイド表示に対応。BossMod の状態取り込みと絶ボス検出、コンテンツファインダーを使ったダンジョン周回補助にも対応します。",
         "ApplicableVersion":  "any",
         "Tags":  [
                      "rolepilot",
                      "guidance",
                      "overlay",
-                     "vnavmesh",
+                     "ultimate",
                      "duty"
                  ],
         "DalamudApiLevel":  15,
@@ -18,14 +18,14 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
-        "Punchline":  "ロール別の立ち位置誘導・vnavmesh 移動補助・ダンジョン周回の土台を提供するプラグイン",
+        "Punchline":  "ロール別の立ち位置誘導と絶コンテンツの完全ガイド表示を提供するプラグイン",
         "AcceptsFeedback":  true,
         "RepoUrl":  "https://github.com/ppap-C/RolePilot-Distro",
-        "DownloadLinkInstall":  "https://github.com/ppap-C/RolePilot-Distro/releases/download/v0.6.0.0/RolePilot-0.6.0.0.zip",
-        "DownloadLinkUpdate":  "https://github.com/ppap-C/RolePilot-Distro/releases/download/v0.6.0.0/RolePilot-0.6.0.0.zip",
-        "DownloadLinkTesting":  "https://github.com/ppap-C/RolePilot-Distro/releases/download/v0.6.0.0/RolePilot-0.6.0.0.zip",
+        "DownloadLinkInstall":  "https://github.com/ppap-C/RolePilot-Distro/releases/download/v0.7.0.0/RolePilot-0.7.0.0.zip",
+        "DownloadLinkUpdate":  "https://github.com/ppap-C/RolePilot-Distro/releases/download/v0.7.0.0/RolePilot-0.7.0.0.zip",
+        "DownloadLinkTesting":  "https://github.com/ppap-C/RolePilot-Distro/releases/download/v0.7.0.0/RolePilot-0.7.0.0.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "LastUpdate":  1798561105
+        "LastUpdate":  1798593968
     }
 ]
