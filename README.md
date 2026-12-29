@@ -15,7 +15,7 @@ https://raw.githubusercontent.com/ppap-C/RolePilot-Distro/main/pluginmaster.json
 
 ## 配布内容
 
-- 最新バージョン: v0.7.0.0（完全ガイド表示: フェーズ/残り時間・ヒント・LB タイミング・次の詠唱・少し先の立ち位置予告を HUD にまとめて表示。自動移動は無効化しガイド表示専用）
-- 配布 zip: `RolePilot-0.7.0.0.zip`（RolePilot.dll / RolePilot.deps.json / RolePilot.json / data\ultimates）
+- 最新バージョン: v0.8.0.0（完全ガイド表示は絶コンテンツ中のみ表示: フェーズ/残り時間・ヒント・LB タイミング・次の詠唱・少し先の立ち位置予告を HUD にまとめて表示。非絶では通常のロール別マーカー・矢印のみ。自動移動は既定 OFF・ON/OFF 切替可）
+- 配布 zip: `RolePilot-0.8.0.0.zip`（RolePilot.dll / RolePilot.deps.json / RolePilot.json / data\ultimates）
 - 更新時は `/xlplugins` の更新、またはプラグインの再インストールで反映できます
 - ソースコードは非公開リポジトリ (ppap-C/rolepilot) で管理しています
